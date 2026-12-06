@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AHMED 2101 - مولد أسماء تيك توك</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <span class="badge">AHMED 2101</span>
+      <h1>مولد أسماء تيك توك</h1>
+      <p>اكتب اسمك أو كلمة تحبها، واختار أسلوب سريع ومرتب لحسابك على TikTok</p>
+    </header>
+
+    <section class="controls">
+      <div class="input-group">
+        <label for="baseWord">الكلمة أو الاسم الأساسي</label>
+        <input id="baseWord" type="text" placeholder="مثال: ahmed أو ghost" maxlength="20" />
+      </div>
+
+      <div class="options-row">
+        <div class="input-group">
+          <label for="styleSelect">الستايل</label>
+          <select id="styleSelect">
+            <option value="clean">مرتب وبسيط</option>
+            <option value="pro">احترافي / Gaming</option>
+            <option value="aesthetic">هادي / Aesthetic</option>
+          </select>
+        </div>
+
+        <button id="generateBtn" class="btn-primary" type="button">توليد الأسماء</button>
+      </div>
+    </section>
+
+    <section class="results-section">
+      <div class="section-header">
+        <h2>الأسماء المقترحة</h2>
+        <span id="countText">0 اسم</span>
+      </div>
+      <div id="resultsList" class="cards-grid"></div>
+    </section>
+
+    <section class="favorites-section">
+      <div class="section-header">
+        <h2>المفضلة</h2>
+        <button id="clearFavBtn" class="btn-ghost" type="button">مسح الكل</button>
+      </div>
+      <div id="favoritesList" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">تم النسخ</div>
+  <script src="script.js"></script>
+</body>
+</html>
